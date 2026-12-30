@@ -1,0 +1,2602 @@
+{
+  "metadata": {
+    "ayah_count": 6236,
+    "translations": {
+      "بوبنهايم": "german_bubenheim_v1.1.6.xml",
+      "رواد": "german_rwwad_v1.0.16.xml",
+      "ابن رسول": "de.aburida.xml",
+      "زيدان": "de.zaidan.xml",
+      "خوري": "de.khoury.xml"
+    },
+    "notes": [
+      "استُبعدت الحواشي وعلامات إحالتها [1] من حساب كلمات المتن والتشابه.",
+      "حُذفت البسملة الملحقة بمطلع السور في tafsirs/quran.json (عدا 1:1) عند اختيار آيات المصطلحات لموافقة بنية الترجمات.",
+      "حُسب التشابه بـ difflib.SequenceMatcher(None, a, b, autojunk=False) بعد تحويل الحروف إلى صغيرة وتحويل ß إلى ss."
+    ]
+  },
+  "translations": {
+    "بوبنهايم": {
+      "size": {
+        "word_count": 151916,
+        "avg_words_per_ayah": 24.36,
+        "sentence_count": 11305,
+        "avg_words_per_sentence": 13.44
+      },
+      "brackets": {
+        "pair_count": 3516,
+        "ayahs_with_brackets": 2338,
+        "ayahs_with_brackets_pct": 37.49,
+        "words_in_brackets": 5104,
+        "words_in_brackets_pct": 3.36
+      },
+      "footnotes": {
+        "count": 0,
+        "word_count": 0,
+        "ayahs": []
+      },
+      "defects": {
+        "unbalanced_brackets_count": 2,
+        "unbalanced_brackets": [
+          {
+            "ayah": "7:28",
+            "brackets": [
+              "()"
+            ]
+          },
+          {
+            "ayah": "34:1",
+            "brackets": [
+              "()"
+            ]
+          }
+        ],
+        "quote_marks": {
+          "german_double": {
+            "opening_„": 610,
+            "closing_“": 9,
+            "closing_”": 0,
+            "mojibake_closing_U+0094": 0
+          },
+          "guillemets": {
+            "opening_«": 0,
+            "closing_»": 0
+          },
+          "single_curly": {
+            "opening_‚": 0,
+            "closing_‘": 0,
+            "right_single_or_apostrophe_’": 388
+          },
+          "neutral_straight": {
+            "double_\"": 0,
+            "single_'": 0
+          },
+          "comma_as_opening_quote": 28,
+          "stray_angle_or_brace": {}
+        },
+        "orthography": {
+          "daß": 934,
+          "dass": 0,
+          "style": "قديم (daß)"
+        },
+        "ocr_suspects": {
+          "lowercase_l_for_I": {
+            "count": 0,
+            "items": []
+          },
+          "uppercase_I_for_l": {
+            "count": 0,
+            "items": []
+          },
+          "digit_in_word": {
+            "count": 0,
+            "items": []
+          },
+          "control_characters": {
+            "count": 0,
+            "ayah_count": 0,
+            "items": []
+          },
+          "fused_words": {
+            "count": 0,
+            "items": []
+          },
+          "standalone_umlaut": {
+            "count": 0,
+            "items": []
+          },
+          "non_german_ayahs": {
+            "count": 0,
+            "ayahs": []
+          }
+        }
+      },
+      "arabic_loanwords": {
+        "distinct_terms": 5,
+        "total_occurrences": 132,
+        "total_excluding_common": 0,
+        "counts": {
+          "Quran/Koran": 72,
+          "Dschinn/Ginn/Jinn/Djinn": 31,
+          "Muslim": 10,
+          "Sura/Sure/Surah": 10,
+          "Islam": 9
+        }
+      }
+    },
+    "رواد": {
+      "size": {
+        "word_count": 158745,
+        "avg_words_per_ayah": 25.46,
+        "sentence_count": 11177,
+        "avg_words_per_sentence": 14.2
+      },
+      "brackets": {
+        "pair_count": 5465,
+        "ayahs_with_brackets": 3352,
+        "ayahs_with_brackets_pct": 53.75,
+        "words_in_brackets": 9128,
+        "words_in_brackets_pct": 5.75
+      },
+      "footnotes": {
+        "count": 28,
+        "word_count": 399,
+        "ayahs": [
+          "2:1",
+          "3:1",
+          "7:1",
+          "10:1",
+          "11:1",
+          "12:1",
+          "13:1",
+          "14:1",
+          "15:1",
+          "19:1",
+          "20:1",
+          "26:1",
+          "27:1",
+          "28:1",
+          "29:1",
+          "30:1",
+          "31:1",
+          "32:1",
+          "36:1",
+          "38:1",
+          "40:1",
+          "41:1",
+          "42:1",
+          "43:1",
+          "44:1",
+          "45:1",
+          "46:1",
+          "50:1"
+        ]
+      },
+      "defects": {
+        "unbalanced_brackets_count": 1,
+        "unbalanced_brackets": [
+          {
+            "ayah": "6:48",
+            "brackets": [
+              "()"
+            ]
+          }
+        ],
+        "quote_marks": {
+          "german_double": {
+            "opening_„": 1769,
+            "closing_“": 1731,
+            "closing_”": 0,
+            "mojibake_closing_U+0094": 0
+          },
+          "guillemets": {
+            "opening_«": 0,
+            "closing_»": 0
+          },
+          "single_curly": {
+            "opening_‚": 22,
+            "closing_‘": 38,
+            "right_single_or_apostrophe_’": 11
+          },
+          "neutral_straight": {
+            "double_\"": 11,
+            "single_'": 226
+          },
+          "comma_as_opening_quote": 23,
+          "stray_angle_or_brace": {}
+        },
+        "orthography": {
+          "daß": 0,
+          "dass": 884,
+          "style": "حديث (dass)"
+        },
+        "ocr_suspects": {
+          "lowercase_l_for_I": {
+            "count": 9,
+            "items": [
+              {
+                "ayah": "2:133",
+                "word": "lsma'il"
+              },
+              {
+                "ayah": "2:136",
+                "word": "lshaq"
+              },
+              {
+                "ayah": "2:140",
+                "word": "lshaq"
+              },
+              {
+                "ayah": "6:86",
+                "word": "lsma'il"
+              },
+              {
+                "ayah": "7:138",
+                "word": "lsrails"
+              },
+              {
+                "ayah": "7:138",
+                "word": "lsrails"
+              },
+              {
+                "ayah": "12:6",
+                "word": "lshaq"
+              },
+              {
+                "ayah": "21:72",
+                "word": "lshaq"
+              },
+              {
+                "ayah": "44:30",
+                "word": "lsrails"
+              }
+            ]
+          },
+          "uppercase_I_for_l": {
+            "count": 0,
+            "items": []
+          },
+          "digit_in_word": {
+            "count": 0,
+            "items": []
+          },
+          "control_characters": {
+            "count": 0,
+            "ayah_count": 0,
+            "items": []
+          },
+          "fused_words": {
+            "count": 0,
+            "items": []
+          },
+          "standalone_umlaut": {
+            "count": 0,
+            "items": []
+          },
+          "non_german_ayahs": {
+            "count": 0,
+            "ayahs": []
+          }
+        }
+      },
+      "arabic_loanwords": {
+        "distinct_terms": 13,
+        "total_occurrences": 237,
+        "total_excluding_common": 24,
+        "counts": {
+          "Quran/Koran": 101,
+          "Muslim": 54,
+          "Dschinn/Ginn/Jinn/Djinn": 34,
+          "Islam": 13,
+          "Sura/Sure/Surah": 11,
+          "Haram": 8,
+          "Taghut": 6,
+          "Hadsch/Haddsch": 2,
+          "Iman": 2,
+          "Umra": 2,
+          "Zakat/Zakah": 2,
+          "Muhsin/Ihsan": 1,
+          "Schirk": 1
+        }
+      }
+    },
+    "ابن رسول": {
+      "size": {
+        "word_count": 151495,
+        "avg_words_per_ayah": 24.29,
+        "sentence_count": 10082,
+        "avg_words_per_sentence": 15.03
+      },
+      "brackets": {
+        "pair_count": 2186,
+        "ayahs_with_brackets": 1664,
+        "ayahs_with_brackets_pct": 26.68,
+        "words_in_brackets": 3595,
+        "words_in_brackets_pct": 2.37
+      },
+      "footnotes": {
+        "count": 0,
+        "word_count": 0,
+        "ayahs": []
+      },
+      "defects": {
+        "unbalanced_brackets_count": 3,
+        "unbalanced_brackets": [
+          {
+            "ayah": "7:141",
+            "brackets": [
+              "()"
+            ]
+          },
+          {
+            "ayah": "8:43",
+            "brackets": [
+              "()"
+            ]
+          },
+          {
+            "ayah": "30:55",
+            "brackets": [
+              "()"
+            ]
+          }
+        ],
+        "quote_marks": {
+          "german_double": {
+            "opening_„": 0,
+            "closing_“": 0,
+            "closing_”": 0,
+            "mojibake_closing_U+0094": 0
+          },
+          "guillemets": {
+            "opening_«": 0,
+            "closing_»": 0
+          },
+          "single_curly": {
+            "opening_‚": 0,
+            "closing_‘": 0,
+            "right_single_or_apostrophe_’": 0
+          },
+          "neutral_straight": {
+            "double_\"": 3516,
+            "single_'": 25
+          },
+          "comma_as_opening_quote": 0,
+          "stray_angle_or_brace": {
+            ">": 1
+          }
+        },
+        "orthography": {
+          "daß": 913,
+          "dass": 0,
+          "style": "قديم (daß)"
+        },
+        "ocr_suspects": {
+          "lowercase_l_for_I": {
+            "count": 78,
+            "items": [
+              {
+                "ayah": "3:35",
+                "word": "lmrans"
+              },
+              {
+                "ayah": "12:47",
+                "word": "lhr"
+              },
+              {
+                "ayah": "12:77",
+                "word": "lhr"
+              },
+              {
+                "ayah": "14:10",
+                "word": "lhr"
+              },
+              {
+                "ayah": "15:28",
+                "word": "lch"
+              },
+              {
+                "ayah": "15:89",
+                "word": "lch"
+              },
+              {
+                "ayah": "17:47",
+                "word": "lhr"
+              },
+              {
+                "ayah": "17:101",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:23",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:24",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:34",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:35",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:60",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:83",
+                "word": "lch"
+              },
+              {
+                "ayah": "18:110",
+                "word": "lch"
+              },
+              {
+                "ayah": "19:18",
+                "word": "lch"
+              },
+              {
+                "ayah": "19:19",
+                "word": "lch"
+              },
+              {
+                "ayah": "19:26",
+                "word": "lch"
+              },
+              {
+                "ayah": "19:30",
+                "word": "lch"
+              },
+              {
+                "ayah": "20:96",
+                "word": "lch"
+              },
+              {
+                "ayah": "20:103",
+                "word": "lhr"
+              },
+              {
+                "ayah": "21:29",
+                "word": "lch"
+              },
+              {
+                "ayah": "21:45",
+                "word": "lch"
+              },
+              {
+                "ayah": "21:109",
+                "word": "lch"
+              },
+              {
+                "ayah": "23:114",
+                "word": "lhr"
+              },
+              {
+                "ayah": "25:8",
+                "word": "lhr"
+              },
+              {
+                "ayah": "25:57",
+                "word": "lch"
+              },
+              {
+                "ayah": "26:20",
+                "word": "lch"
+              },
+              {
+                "ayah": "26:168",
+                "word": "lch"
+              },
+              {
+                "ayah": "26:216",
+                "word": "lch"
+              },
+              {
+                "ayah": "27:7",
+                "word": "lch"
+              },
+              {
+                "ayah": "27:22",
+                "word": "lch"
+              },
+              {
+                "ayah": "27:39",
+                "word": "lch"
+              },
+              {
+                "ayah": "27:40",
+                "word": "lch"
+              },
+              {
+                "ayah": "27:92",
+                "word": "lch"
+              },
+              {
+                "ayah": "28:22",
+                "word": "lch"
+              },
+              {
+                "ayah": "28:27",
+                "word": "lch"
+              },
+              {
+                "ayah": "29:25",
+                "word": "lhr"
+              },
+              {
+                "ayah": "29:26",
+                "word": "lch"
+              },
+              {
+                "ayah": "29:28",
+                "word": "lhr"
+              },
+              {
+                "ayah": "30:56",
+                "word": "lhr"
+              },
+              {
+                "ayah": "30:58",
+                "word": "lhr"
+              },
+              {
+                "ayah": "34:25",
+                "word": "lhr"
+              },
+              {
+                "ayah": "34:46",
+                "word": "lch"
+              },
+              {
+                "ayah": "34:47",
+                "word": "lch"
+              },
+              {
+                "ayah": "36:15",
+                "word": "lhr"
+              },
+              {
+                "ayah": "37:51",
+                "word": "lch"
+              },
+              {
+                "ayah": "38:32",
+                "word": "lch"
+              },
+              {
+                "ayah": "38:65",
+                "word": "lch"
+              },
+              {
+                "ayah": "38:76",
+                "word": "lch"
+              },
+              {
+                "ayah": "38:86",
+                "word": "lch"
+              },
+              {
+                "ayah": "40:27",
+                "word": "lch"
+              },
+              {
+                "ayah": "40:29",
+                "word": "lch"
+              },
+              {
+                "ayah": "41:6",
+                "word": "lch"
+              },
+              {
+                "ayah": "41:13",
+                "word": "lch"
+              },
+              {
+                "ayah": "41:33",
+                "word": "lch"
+              },
+              {
+                "ayah": "42:15",
+                "word": "lch"
+              },
+              {
+                "ayah": "42:23",
+                "word": "lch"
+              },
+              {
+                "ayah": "43:24",
+                "word": "lhr"
+              },
+              {
+                "ayah": "43:26",
+                "word": "lch"
+              },
+              {
+                "ayah": "43:46",
+                "word": "lch"
+              },
+              {
+                "ayah": "43:77",
+                "word": "lhr"
+              },
+              {
+                "ayah": "46:9",
+                "word": "lch"
+              },
+              {
+                "ayah": "46:20",
+                "word": "lhr"
+              },
+              {
+                "ayah": "48:15",
+                "word": "lhr"
+              },
+              {
+                "ayah": "48:16",
+                "word": "lhr"
+              },
+              {
+                "ayah": "49:14",
+                "word": "lhr"
+              },
+              {
+                "ayah": "54:10",
+                "word": "lch"
+              },
+              {
+                "ayah": "59:16",
+                "word": "lch"
+              },
+              {
+                "ayah": "60:4",
+                "word": "lch"
+              },
+              {
+                "ayah": "66:12",
+                "word": "lmrans"
+              },
+              {
+                "ayah": "72:20",
+                "word": "lch"
+              },
+              {
+                "ayah": "72:21",
+                "word": "lch"
+              },
+              {
+                "ayah": "72:23",
+                "word": "lch"
+              },
+              {
+                "ayah": "72:25",
+                "word": "lch"
+              },
+              {
+                "ayah": "79:24",
+                "word": "lch"
+              },
+              {
+                "ayah": "90:6",
+                "word": "lch"
+              },
+              {
+                "ayah": "114:1",
+                "word": "lch"
+              }
+            ]
+          },
+          "uppercase_I_for_l": {
+            "count": 3,
+            "items": [
+              {
+                "ayah": "2:198",
+                "word": "AI-"
+              },
+              {
+                "ayah": "53:19",
+                "word": "AI"
+              },
+              {
+                "ayah": "101:2",
+                "word": "AI-"
+              }
+            ]
+          },
+          "digit_in_word": {
+            "count": 1,
+            "items": [
+              {
+                "ayah": "37:125",
+                "word": "8a"
+              }
+            ]
+          },
+          "control_characters": {
+            "count": 0,
+            "ayah_count": 0,
+            "items": []
+          },
+          "fused_words": {
+            "count": 2,
+            "items": [
+              {
+                "ayah": "84:6",
+                "word": "sollstIhm"
+              },
+              {
+                "ayah": "98:3",
+                "word": "geradlinigeVorschriften"
+              }
+            ]
+          },
+          "standalone_umlaut": {
+            "count": 0,
+            "items": []
+          },
+          "non_german_ayahs": {
+            "count": 0,
+            "ayahs": []
+          }
+        }
+      },
+      "arabic_loanwords": {
+        "distinct_terms": 10,
+        "total_occurrences": 204,
+        "total_excluding_common": 42,
+        "counts": {
+          "Quran/Koran": 97,
+          "Dschinn/Ginn/Jinn/Djinn": 32,
+          "Zakat/Zakah": 30,
+          "Islam": 13,
+          "Muslim": 11,
+          "Sura/Sure/Surah": 9,
+          "Qibla": 6,
+          "Umra": 3,
+          "Aya/Ayat": 2,
+          "Haram": 1
+        }
+      }
+    },
+    "زيدان": {
+      "size": {
+        "word_count": 151783,
+        "avg_words_per_ayah": 24.34,
+        "sentence_count": 11780,
+        "avg_words_per_sentence": 12.88
+      },
+      "brackets": {
+        "pair_count": 1423,
+        "ayahs_with_brackets": 1075,
+        "ayahs_with_brackets_pct": 17.24,
+        "words_in_brackets": 2716,
+        "words_in_brackets_pct": 1.79
+      },
+      "footnotes": {
+        "count": 0,
+        "word_count": 0,
+        "ayahs": []
+      },
+      "defects": {
+        "unbalanced_brackets_count": 1,
+        "unbalanced_brackets": [
+          {
+            "ayah": "38:22",
+            "brackets": [
+              "()"
+            ]
+          }
+        ],
+        "quote_marks": {
+          "german_double": {
+            "opening_„": 0,
+            "closing_“": 0,
+            "closing_”": 0,
+            "mojibake_closing_U+0094": 19
+          },
+          "guillemets": {
+            "opening_«": 0,
+            "closing_»": 0
+          },
+          "single_curly": {
+            "opening_‚": 0,
+            "closing_‘": 0,
+            "right_single_or_apostrophe_’": 0
+          },
+          "neutral_straight": {
+            "double_\"": 3365,
+            "single_'": 246
+          },
+          "comma_as_opening_quote": 0,
+          "stray_angle_or_brace": {}
+        },
+        "orthography": {
+          "daß": 698,
+          "dass": 0,
+          "style": "قديم (daß)"
+        },
+        "ocr_suspects": {
+          "lowercase_l_for_I": {
+            "count": 0,
+            "items": []
+          },
+          "uppercase_I_for_l": {
+            "count": 0,
+            "items": []
+          },
+          "digit_in_word": {
+            "count": 0,
+            "items": []
+          },
+          "control_characters": {
+            "count": 35,
+            "ayah_count": 34,
+            "items": [
+              {
+                "ayah": "2:19",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "2:61",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "2:173",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "3:7",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "3:24",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "3:119",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "5:69",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "5:118",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "6:155",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "6:161",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "7:44",
+                "codes": [
+                  "U+0094",
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "7:90",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "7:153",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "9:13",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "9:17",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "9:63",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "10:77",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "10:83",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "11:35",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "12:4",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "12:36",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "12:66",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "12:69",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "14:11",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "16:57",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "19:4",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "23:94",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "26:14",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "28:11",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "28:65",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "31:20",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "33:18",
+                "codes": [
+                  "U+0094"
+                ]
+              },
+              {
+                "ayah": "33:50",
+                "codes": [
+                  "U+0096"
+                ]
+              },
+              {
+                "ayah": "38:60",
+                "codes": [
+                  "U+0094"
+                ]
+              }
+            ]
+          },
+          "fused_words": {
+            "count": 137,
+            "items": [
+              {
+                "ayah": "2:41",
+                "word": "gemäßMir"
+              },
+              {
+                "ayah": "2:42",
+                "word": "dasWahre"
+              },
+              {
+                "ayah": "2:96",
+                "word": "alleMenschen"
+              },
+              {
+                "ayah": "2:172",
+                "word": "dieWIR"
+              },
+              {
+                "ayah": "2:221",
+                "word": "eineMumin"
+              },
+              {
+                "ayah": "2:221",
+                "word": "eineMuschrika"
+              },
+              {
+                "ayah": "2:232",
+                "word": "ihrerWartezeit"
+              },
+              {
+                "ayah": "2:240",
+                "word": "undWohnrecht"
+              },
+              {
+                "ayah": "2:253",
+                "word": "dieWunderzeichen"
+              },
+              {
+                "ayah": "2:259",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "3:19",
+                "word": "dasWissen"
+              },
+              {
+                "ayah": "3:81",
+                "word": "undWeisheit"
+              },
+              {
+                "ayah": "3:95",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "3:96",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "3:110",
+                "word": "vomMißbilligten"
+              },
+              {
+                "ayah": "3:110",
+                "word": "mancheMumin"
+              },
+              {
+                "ayah": "3:173",
+                "word": "besteWakil"
+              },
+              {
+                "ayah": "3:181",
+                "word": "undWIR"
+              },
+              {
+                "ayah": "4:4",
+                "word": "ihreMorgengabe"
+              },
+              {
+                "ayah": "4:89",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "6:30",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "6:50",
+                "word": "dieMagazine"
+              },
+              {
+                "ayah": "6:57",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "6:102",
+                "word": "allesWakil"
+              },
+              {
+                "ayah": "6:110",
+                "word": "ersteMal"
+              },
+              {
+                "ayah": "6:152",
+                "word": "vollständigesMaß"
+              },
+              {
+                "ayah": "7:16",
+                "word": "geradenWeg"
+              },
+              {
+                "ayah": "7:46",
+                "word": "sindMänner"
+              },
+              {
+                "ayah": "7:160",
+                "word": "wasWIR"
+              },
+              {
+                "ayah": "8:3",
+                "word": "dasWIR"
+              },
+              {
+                "ayah": "8:20",
+                "word": "ALLAHund"
+              },
+              {
+                "ayah": "8:30",
+                "word": "ALLAHist"
+              },
+              {
+                "ayah": "8:72",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "9:14",
+                "word": "läßtMenschen"
+              },
+              {
+                "ayah": "9:14",
+                "word": "dieMumin"
+              },
+              {
+                "ayah": "9:48",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "9:70",
+                "word": "dieMitteilung"
+              },
+              {
+                "ayah": "9:71",
+                "word": "dieMumin"
+              },
+              {
+                "ayah": "9:113",
+                "word": "dieMuschrik"
+              },
+              {
+                "ayah": "9:120",
+                "word": "ALLAHläßt"
+              },
+              {
+                "ayah": "10:26",
+                "word": "ihreMienen"
+              },
+              {
+                "ayah": "10:35",
+                "word": "zurWahrheit"
+              },
+              {
+                "ayah": "10:46",
+                "word": "wasWIR"
+              },
+              {
+                "ayah": "10:65",
+                "word": "ALLAHgehört"
+              },
+              {
+                "ayah": "10:77",
+                "word": "dieMagier"
+              },
+              {
+                "ayah": "10:81",
+                "word": "sagteMusa"
+              },
+              {
+                "ayah": "10:81",
+                "word": "dasWirken"
+              },
+              {
+                "ayah": "10:93",
+                "word": "dasWissen"
+              },
+              {
+                "ayah": "11:17",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "11:46",
+                "word": "bitteMich"
+              },
+              {
+                "ayah": "11:103",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "11:120",
+                "word": "dieMumin"
+              },
+              {
+                "ayah": "12:26",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "12:51",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "13:1",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "13:8",
+                "word": "jedeWeibliche"
+              },
+              {
+                "ayah": "14:52",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "15:64",
+                "word": "derWahrheit"
+              },
+              {
+                "ayah": "17:3",
+                "word": "dieWIR"
+              },
+              {
+                "ayah": "17:7",
+                "word": "ersteMal"
+              },
+              {
+                "ayah": "17:60",
+                "word": "dasWIR"
+              },
+              {
+                "ayah": "17:86",
+                "word": "alsWakil"
+              },
+              {
+                "ayah": "18:13",
+                "word": "jungeMänner"
+              },
+              {
+                "ayah": "18:13",
+                "word": "undWIR"
+              },
+              {
+                "ayah": "18:21",
+                "word": "eineMoschee"
+              },
+              {
+                "ayah": "19:28",
+                "word": "deineMutter"
+              },
+              {
+                "ayah": "19:58",
+                "word": "dieWIR"
+              },
+              {
+                "ayah": "20:42",
+                "word": "mitMeinen"
+              },
+              {
+                "ayah": "20:66",
+                "word": "ihreMagie"
+              },
+              {
+                "ayah": "20:123",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "21:3",
+                "word": "dieMagie"
+              },
+              {
+                "ayah": "21:7",
+                "word": "alsMänner"
+              },
+              {
+                "ayah": "21:7",
+                "word": "denenWIRWahy"
+              },
+              {
+                "ayah": "21:108",
+                "word": "alsWahy"
+              },
+              {
+                "ayah": "22:41",
+                "word": "vomMißbilligten"
+              },
+              {
+                "ayah": "22:48",
+                "word": "dasWerden"
+              },
+              {
+                "ayah": "22:78",
+                "word": "besteMaula"
+              },
+              {
+                "ayah": "24:1",
+                "word": "dieWIR"
+              },
+              {
+                "ayah": "24:33",
+                "word": "sieMukataba"
+              },
+              {
+                "ayah": "25:7",
+                "word": "einWarner"
+              },
+              {
+                "ayah": "25:49",
+                "word": "damitWIR"
+              },
+              {
+                "ayah": "26:6",
+                "word": "dieMitteilung"
+              },
+              {
+                "ayah": "26:70",
+                "word": "seinemVater"
+              },
+              {
+                "ayah": "26:85",
+                "word": "desWohlergehens"
+              },
+              {
+                "ayah": "26:139",
+                "word": "keineMumin"
+              },
+              {
+                "ayah": "26:199",
+                "word": "keineMumin"
+              },
+              {
+                "ayah": "28:53",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "29:47",
+                "word": "dieKafir"
+              },
+              {
+                "ayah": "29:51",
+                "word": "daßWIR"
+              },
+              {
+                "ayah": "32:26",
+                "word": "vieleWIR"
+              },
+              {
+                "ayah": "33:4",
+                "word": "dasWahre"
+              },
+              {
+                "ayah": "33:24",
+                "word": "ihreWahrhaftigkeit"
+              },
+              {
+                "ayah": "33:35",
+                "word": "wahrhaftigenMänner"
+              },
+              {
+                "ayah": "33:73",
+                "word": "dieMuschrik"
+              },
+              {
+                "ayah": "33:73",
+                "word": "dieMuschrik"
+              },
+              {
+                "ayah": "34:14",
+                "word": "alsWIR"
+              },
+              {
+                "ayah": "35:11",
+                "word": "keineWeibliche"
+              },
+              {
+                "ayah": "35:17",
+                "word": "ALLAHkeinesfalls"
+              },
+              {
+                "ayah": "35:28",
+                "word": "dieWissenden"
+              },
+              {
+                "ayah": "35:29",
+                "word": "dasWIR"
+              },
+              {
+                "ayah": "35:39",
+                "word": "dieKafir"
+              },
+              {
+                "ayah": "36:31",
+                "word": "vieleWIR"
+              },
+              {
+                "ayah": "40:39",
+                "word": "dieWohnstätte"
+              },
+              {
+                "ayah": "40:40",
+                "word": "obMann"
+              },
+              {
+                "ayah": "41:51",
+                "word": "eineWohltat"
+              },
+              {
+                "ayah": "41:53",
+                "word": "dieWahrheit"
+              },
+              {
+                "ayah": "42:24",
+                "word": "dasWahre"
+              },
+              {
+                "ayah": "42:38",
+                "word": "wasWIR"
+              },
+              {
+                "ayah": "43:33",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "43:43",
+                "word": "alsWahy"
+              },
+              {
+                "ayah": "43:56",
+                "word": "machtenWIR"
+              },
+              {
+                "ayah": "46:7",
+                "word": "zurWahrheit"
+              },
+              {
+                "ayah": "47:3",
+                "word": "demWahren"
+              },
+              {
+                "ayah": "47:15",
+                "word": "wohlschmeckendemWein"
+              },
+              {
+                "ayah": "51:15",
+                "word": "dieMuttaqi"
+              },
+              {
+                "ayah": "55:41",
+                "word": "ihreMerkmale"
+              },
+              {
+                "ayah": "56:38",
+                "word": "dieWeggenossen"
+              },
+              {
+                "ayah": "56:61",
+                "word": "daßWIR"
+              },
+              {
+                "ayah": "57:19",
+                "word": "äußerstWahrhaftigen"
+              },
+              {
+                "ayah": "57:25",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "57:29",
+                "word": "keineMacht"
+              },
+              {
+                "ayah": "58:8",
+                "word": "dasWerden"
+              },
+              {
+                "ayah": "58:11",
+                "word": "dasWissen"
+              },
+              {
+                "ayah": "60:1",
+                "word": "derWahrheit"
+              },
+              {
+                "ayah": "60:1",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "60:9",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "60:9",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "60:13",
+                "word": "alsWali"
+              },
+              {
+                "ayah": "65:4",
+                "word": "keineMenstruation"
+              },
+              {
+                "ayah": "67:30",
+                "word": "fließendesWasser"
+              },
+              {
+                "ayah": "74:6",
+                "word": "umMehrung"
+              },
+              {
+                "ayah": "81:18",
+                "word": "beimWerden"
+              },
+              {
+                "ayah": "81:19",
+                "word": "dasWort"
+              },
+              {
+                "ayah": "83:6",
+                "word": "dieMenschen"
+              },
+              {
+                "ayah": "89:17",
+                "word": "keineWürde"
+              },
+              {
+                "ayah": "102:5",
+                "word": "dasWissen"
+              },
+              {
+                "ayah": "110:2",
+                "word": "dieMenschen"
+              }
+            ]
+          },
+          "standalone_umlaut": {
+            "count": 0,
+            "items": []
+          },
+          "non_german_ayahs": {
+            "count": 0,
+            "ayahs": []
+          }
+        }
+      },
+      "arabic_loanwords": {
+        "distinct_terms": 53,
+        "total_occurrences": 3828,
+        "total_excluding_common": 3603,
+        "counts": {
+          "Iman": 594,
+          "Aya/Ayat": 388,
+          "Kufr": 367,
+          "Mumin": 211,
+          "Taqwa": 184,
+          "Dschanna/Dschannat": 153,
+          "Kafir": 145,
+          "Rizq": 119,
+          "Quran/Koran": 110,
+          "Din": 107,
+          "Wali/Auliya": 94,
+          "Dschahannam": 82,
+          "Schirk": 76,
+          "Haram": 74,
+          "Wahy": 72,
+          "Sudschud": 65,
+          "Umma/Umam": 62,
+          "Fitna": 57,
+          "Muhsin/Ihsan": 56,
+          "Fasiq/Fisq": 54,
+          "Muttaqi": 52,
+          "Salam": 46,
+          "Sabilillah": 44,
+          "Tawakkul": 44,
+          "Muschrik": 43,
+          "Muslim": 39,
+          "Munafiq/Nifaq": 37,
+          "Dschihad": 35,
+          "Halal": 34,
+          "An'am": 33,
+          "Dschinn/Ginn/Jinn/Djinn": 33,
+          "Islam": 33,
+          "Zakat/Zakah": 32,
+          "Baraka": 24,
+          "Hidschra": 22,
+          "Wakil": 22,
+          "Al'ahrsch": 21,
+          "Alhamdulillah": 21,
+          "Maula": 18,
+          "Tayyibat": 18,
+          "Ruhh": 16,
+          "Sadaqa": 15,
+          "Ruku": 13,
+          "Hanif": 11,
+          "Hadsch/Haddsch": 10,
+          "Sura/Sure/Surah": 10,
+          "Riba": 9,
+          "Taghut": 9,
+          "Siyam": 7,
+          "Umra": 3,
+          "Bismillah": 2,
+          "Ghibah": 1,
+          "Salat/Salah": 1
+        }
+      }
+    },
+    "خوري": {
+      "size": {
+        "word_count": 149410,
+        "avg_words_per_ayah": 23.96,
+        "sentence_count": 11758,
+        "avg_words_per_sentence": 12.71
+      },
+      "brackets": {
+        "pair_count": 1059,
+        "ayahs_with_brackets": 902,
+        "ayahs_with_brackets_pct": 14.46,
+        "words_in_brackets": 1600,
+        "words_in_brackets_pct": 1.07
+      },
+      "footnotes": {
+        "count": 0,
+        "word_count": 0,
+        "ayahs": []
+      },
+      "defects": {
+        "unbalanced_brackets_count": 3,
+        "unbalanced_brackets": [
+          {
+            "ayah": "24:35",
+            "brackets": [
+              "{}"
+            ]
+          },
+          {
+            "ayah": "33:37",
+            "brackets": [
+              "()"
+            ]
+          },
+          {
+            "ayah": "69:10",
+            "brackets": [
+              "()"
+            ]
+          }
+        ],
+        "quote_marks": {
+          "german_double": {
+            "opening_„": 0,
+            "closing_“": 0,
+            "closing_”": 0,
+            "mojibake_closing_U+0094": 0
+          },
+          "guillemets": {
+            "opening_«": 1378,
+            "closing_»": 1361
+          },
+          "single_curly": {
+            "opening_‚": 0,
+            "closing_‘": 0,
+            "right_single_or_apostrophe_’": 0
+          },
+          "neutral_straight": {
+            "double_\"": 11,
+            "single_'": 0
+          },
+          "comma_as_opening_quote": 0,
+          "stray_angle_or_brace": {
+            "<": 5,
+            ">": 22,
+            "}": 1
+          }
+        },
+        "orthography": {
+          "daß": 926,
+          "dass": 0,
+          "style": "قديم (daß)"
+        },
+        "ocr_suspects": {
+          "lowercase_l_for_I": {
+            "count": 0,
+            "items": []
+          },
+          "uppercase_I_for_l": {
+            "count": 0,
+            "items": []
+          },
+          "digit_in_word": {
+            "count": 1,
+            "items": [
+              {
+                "ayah": "38:48",
+                "word": "Dhu1"
+              }
+            ]
+          },
+          "control_characters": {
+            "count": 0,
+            "ayah_count": 0,
+            "items": []
+          },
+          "fused_words": {
+            "count": 1,
+            "items": [
+              {
+                "ayah": "45:32",
+                "word": "möglichWir"
+              }
+            ]
+          },
+          "standalone_umlaut": {
+            "count": 1,
+            "items": [
+              {
+                "ayah": "24:58",
+                "char": "Ö"
+              }
+            ]
+          },
+          "non_german_ayahs": {
+            "count": 2,
+            "ayahs": [
+              "9:128",
+              "9:129"
+            ]
+          }
+        }
+      },
+      "arabic_loanwords": {
+        "distinct_terms": 5,
+        "total_occurrences": 126,
+        "total_excluding_common": 0,
+        "counts": {
+          "Quran/Koran": 69,
+          "Dschinn/Ginn/Jinn/Djinn": 32,
+          "Sura/Sure/Surah": 10,
+          "Muslim": 8,
+          "Islam": 7
+        }
+      }
+    }
+  },
+  "similarity": [
+    {
+      "pair": "بوبنهايم × رواد",
+      "translation_a": "بوبنهايم",
+      "translation_b": "رواد",
+      "mean_similarity": 0.8772,
+      "exact_matches": 1096,
+      "ge_0_8_count": 5075,
+      "ge_0_8_pct": 81.38
+    },
+    {
+      "pair": "بوبنهايم × ابن رسول",
+      "translation_a": "بوبنهايم",
+      "translation_b": "ابن رسول",
+      "mean_similarity": 0.5578,
+      "exact_matches": 84,
+      "ge_0_8_count": 446,
+      "ge_0_8_pct": 7.15
+    },
+    {
+      "pair": "بوبنهايم × زيدان",
+      "translation_a": "بوبنهايم",
+      "translation_b": "زيدان",
+      "mean_similarity": 0.492,
+      "exact_matches": 47,
+      "ge_0_8_count": 196,
+      "ge_0_8_pct": 3.14
+    },
+    {
+      "pair": "بوبنهايم × خوري",
+      "translation_a": "بوبنهايم",
+      "translation_b": "خوري",
+      "mean_similarity": 0.6937,
+      "exact_matches": 195,
+      "ge_0_8_count": 1747,
+      "ge_0_8_pct": 28.01
+    },
+    {
+      "pair": "رواد × ابن رسول",
+      "translation_a": "رواد",
+      "translation_b": "ابن رسول",
+      "mean_similarity": 0.5528,
+      "exact_matches": 90,
+      "ge_0_8_count": 426,
+      "ge_0_8_pct": 6.83
+    },
+    {
+      "pair": "رواد × زيدان",
+      "translation_a": "رواد",
+      "translation_b": "زيدان",
+      "mean_similarity": 0.4933,
+      "exact_matches": 49,
+      "ge_0_8_count": 188,
+      "ge_0_8_pct": 3.01
+    },
+    {
+      "pair": "رواد × خوري",
+      "translation_a": "رواد",
+      "translation_b": "خوري",
+      "mean_similarity": 0.6632,
+      "exact_matches": 102,
+      "ge_0_8_count": 1309,
+      "ge_0_8_pct": 20.99
+    },
+    {
+      "pair": "ابن رسول × زيدان",
+      "translation_a": "ابن رسول",
+      "translation_b": "زيدان",
+      "mean_similarity": 0.4459,
+      "exact_matches": 37,
+      "ge_0_8_count": 131,
+      "ge_0_8_pct": 2.1
+    },
+    {
+      "pair": "ابن رسول × خوري",
+      "translation_a": "ابن رسول",
+      "translation_b": "خوري",
+      "mean_similarity": 0.5394,
+      "exact_matches": 59,
+      "ge_0_8_count": 401,
+      "ge_0_8_pct": 6.43
+    },
+    {
+      "pair": "زيدان × خوري",
+      "translation_a": "زيدان",
+      "translation_b": "خوري",
+      "mean_similarity": 0.4591,
+      "exact_matches": 29,
+      "ge_0_8_count": 150,
+      "ge_0_8_pct": 2.41
+    }
+  ],
+  "terminology": {
+    "لفظ الجلالة": {
+      "arabic_ayah_count": 1825,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Allah",
+          "dominant_count": 1823,
+          "dominant_pct": 99.89,
+          "equivalents": {
+            "Allah": 1823
+          },
+          "unclassified_count": 2,
+          "unclassified_pct": 0.11,
+          "unclassified_ayahs": [
+            "57:18",
+            "60:9"
+          ]
+        },
+        "رواد": {
+          "dominant_equivalent": "Allah",
+          "dominant_count": 1823,
+          "dominant_pct": 99.89,
+          "equivalents": {
+            "Allah": 1823
+          },
+          "unclassified_count": 2,
+          "unclassified_pct": 0.11,
+          "unclassified_ayahs": [
+            "57:18",
+            "60:9"
+          ]
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Allah",
+          "dominant_count": 1824,
+          "dominant_pct": 99.95,
+          "equivalents": {
+            "Allah": 1824
+          },
+          "unclassified_count": 1,
+          "unclassified_pct": 0.05,
+          "unclassified_ayahs": [
+            "7:187"
+          ]
+        },
+        "زيدان": {
+          "dominant_equivalent": "ALLAH",
+          "dominant_count": 1792,
+          "dominant_pct": 98.19,
+          "equivalents": {
+            "ALLAH": 1792,
+            "عبارة عربية فيها لفظ الجلالة (sabilillah/Alhamdulillah...)": 13
+          },
+          "unclassified_count": 20,
+          "unclassified_pct": 1.1,
+          "unclassified_ayahs": [
+            "8:20",
+            "10:65",
+            "10:82",
+            "16:98",
+            "16:108",
+            "18:39",
+            "18:69",
+            "22:12",
+            "27:8",
+            "28:27",
+            "28:68",
+            "30:17",
+            "30:50",
+            "35:17",
+            "37:102",
+            "37:159",
+            "39:63",
+            "39:64",
+            "58:18",
+            "64:9"
+          ]
+        },
+        "خوري": {
+          "dominant_equivalent": "Gott",
+          "dominant_count": 1824,
+          "dominant_pct": 99.95,
+          "equivalents": {
+            "Gott": 1824,
+            "Allah": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الرحمن": {
+      "arabic_ayah_count": 56,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Allerbarmer",
+          "dominant_count": 55,
+          "dominant_pct": 98.21,
+          "equivalents": {
+            "Allerbarmer": 55
+          },
+          "unclassified_count": 1,
+          "unclassified_pct": 1.79,
+          "unclassified_ayahs": [
+            "25:26"
+          ]
+        },
+        "رواد": {
+          "dominant_equivalent": "Allerbarmer",
+          "dominant_count": 56,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Allerbarmer": 56
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Allerbarmer",
+          "dominant_count": 53,
+          "dominant_pct": 94.64,
+          "equivalents": {
+            "Allerbarmer": 53,
+            "Barmherziger": 1,
+            "Sich-Erbarmender": 1
+          },
+          "unclassified_count": 1,
+          "unclassified_pct": 1.79,
+          "unclassified_ayahs": [
+            "26:5"
+          ]
+        },
+        "زيدان": {
+          "dominant_equivalent": "Allgnade Erweisender",
+          "dominant_count": 55,
+          "dominant_pct": 98.21,
+          "equivalents": {
+            "Allgnade Erweisender": 55,
+            "Rahman (عربي)": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "Erbarmer",
+          "dominant_count": 56,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Erbarmer": 56
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "التقوى ومشتقاتها": {
+      "arabic_ayah_count": 221,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "gottesfürchtig / Gottesfurcht",
+          "dominant_count": 132,
+          "dominant_pct": 59.73,
+          "equivalents": {
+            "gottesfürchtig / Gottesfurcht": 132,
+            "fürchten / Furcht": 77,
+            "sich hüten / bewahren / schützen": 11,
+            "rechtschaffen / gerecht": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "fürchten / Furcht",
+          "dominant_count": 210,
+          "dominant_pct": 95.02,
+          "equivalents": {
+            "fürchten / Furcht": 210,
+            "sich hüten / bewahren / schützen": 11
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "gottesfürchtig / Gottesfurcht",
+          "dominant_count": 101,
+          "dominant_pct": 45.7,
+          "equivalents": {
+            "gottesfürchtig / Gottesfurcht": 101,
+            "fürchten / Furcht": 98,
+            "rechtschaffen / gerecht": 7,
+            "sich hüten / bewahren / schützen": 6,
+            "Ehrfurcht": 3,
+            "fromm / Frömmigkeit": 3,
+            "meiden": 1
+          },
+          "unclassified_count": 2,
+          "unclassified_pct": 0.9,
+          "unclassified_ayahs": [
+            "28:83",
+            "47:17"
+          ]
+        },
+        "زيدان": {
+          "dominant_equivalent": "Taqwa / Muttaqi",
+          "dominant_count": 217,
+          "dominant_pct": 98.19,
+          "equivalents": {
+            "Taqwa / Muttaqi": 217,
+            "sich hüten / bewahren / schützen": 3
+          },
+          "unclassified_count": 1,
+          "unclassified_pct": 0.45,
+          "unclassified_ayahs": [
+            "51:15"
+          ]
+        },
+        "خوري": {
+          "dominant_equivalent": "gottesfürchtig / Gottesfurcht",
+          "dominant_count": 126,
+          "dominant_pct": 57.01,
+          "equivalents": {
+            "gottesfürchtig / Gottesfurcht": 126,
+            "fürchten / Furcht": 80,
+            "sich hüten / bewahren / schützen": 11,
+            "fromm / Frömmigkeit": 4
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الصلاة": {
+      "arabic_ayah_count": 78,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Gebet (بمركّباته دون Bittgebet)",
+          "dominant_count": 76,
+          "dominant_pct": 97.44,
+          "equivalents": {
+            "Gebet (بمركّباته دون Bittgebet)": 76,
+            "Segen / Segnungen": 1,
+            "Synagogen / Gebetshäuser / Gebetsstätten": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "Gebet (بمركّباته دون Bittgebet)",
+          "dominant_count": 76,
+          "dominant_pct": 97.44,
+          "equivalents": {
+            "Gebet (بمركّباته دون Bittgebet)": 76,
+            "Segen / Segnungen": 1,
+            "Synagogen / Gebetshäuser / Gebetsstätten": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Gebet (بمركّباته دون Bittgebet)",
+          "dominant_count": 75,
+          "dominant_pct": 96.15,
+          "equivalents": {
+            "Gebet (بمركّباته دون Bittgebet)": 75,
+            "Segen / Segnungen": 2,
+            "Synagogen / Gebetshäuser / Gebetsstätten": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "زيدان": {
+          "dominant_equivalent": "rituelles Gebet",
+          "dominant_count": 69,
+          "dominant_pct": 88.46,
+          "equivalents": {
+            "rituelles Gebet": 69,
+            "Gebet (بمركّباته دون Bittgebet)": 5,
+            "Bittgebet": 2,
+            "Synagogen / Gebetshäuser / Gebetsstätten": 1,
+            "Vergebungen": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "Gebet (بمركّباته دون Bittgebet)",
+          "dominant_count": 76,
+          "dominant_pct": 97.44,
+          "equivalents": {
+            "Gebet (بمركّباته دون Bittgebet)": 76,
+            "Segen / Segnungen": 1,
+            "Synagogen / Gebetshäuser / Gebetsstätten": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الزكاة": {
+      "arabic_ayah_count": 32,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Abgabe",
+          "dominant_count": 30,
+          "dominant_pct": 93.75,
+          "equivalents": {
+            "Abgabe": 30,
+            "Reinheit / Lauterkeit": 2
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "Pflichtabgabe",
+          "dominant_count": 30,
+          "dominant_pct": 93.75,
+          "equivalents": {
+            "Pflichtabgabe": 30,
+            "Reinheit / Lauterkeit": 2
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Zakah",
+          "dominant_count": 30,
+          "dominant_pct": 93.75,
+          "equivalents": {
+            "Zakah": 30,
+            "Reinheit / Lauterkeit": 2
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "زيدان": {
+          "dominant_equivalent": "Zakat",
+          "dominant_count": 30,
+          "dominant_pct": 93.75,
+          "equivalents": {
+            "Zakat": 30,
+            "Reinheit / Lauterkeit": 2
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "Abgabe",
+          "dominant_count": 29,
+          "dominant_pct": 90.62,
+          "equivalents": {
+            "Abgabe": 29,
+            "Reinheit / Lauterkeit": 2,
+            "Almosen": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الذين كفروا": {
+      "arabic_ayah_count": 152,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "ungläubig / Ungläubige",
+          "dominant_count": 142,
+          "dominant_pct": 93.42,
+          "equivalents": {
+            "ungläubig / Ungläubige": 142,
+            "leugnen / verleugnen / ableugnen": 10
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "ungläubig / Ungläubige",
+          "dominant_count": 142,
+          "dominant_pct": 93.42,
+          "equivalents": {
+            "ungläubig / Ungläubige": 142,
+            "leugnen / verleugnen / ableugnen": 10
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "ungläubig / Ungläubige",
+          "dominant_count": 137,
+          "dominant_pct": 90.13,
+          "equivalents": {
+            "ungläubig / Ungläubige": 137,
+            "nicht glauben": 9,
+            "leugnen / verleugnen / ableugnen": 3
+          },
+          "unclassified_count": 3,
+          "unclassified_pct": 1.97,
+          "unclassified_ayahs": [
+            "13:5",
+            "29:23",
+            "46:3"
+          ]
+        },
+        "زيدان": {
+          "dominant_equivalent": "Kufr / Kafir",
+          "dominant_count": 152,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Kufr / Kafir": 152
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "ungläubig / Ungläubige",
+          "dominant_count": 134,
+          "dominant_pct": 88.16,
+          "equivalents": {
+            "ungläubig / Ungläubige": 134,
+            "leugnen / verleugnen / ableugnen": 10,
+            "nicht glauben": 8
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الذين آمنوا": {
+      "arabic_ayah_count": 220,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "glauben (الفعل)",
+          "dominant_count": 215,
+          "dominant_pct": 97.73,
+          "equivalents": {
+            "glauben (الفعل)": 215,
+            "Gläubige / gläubig": 5
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "glauben (الفعل)",
+          "dominant_count": 216,
+          "dominant_pct": 98.18,
+          "equivalents": {
+            "glauben (الفعل)": 216,
+            "Gläubige / gläubig": 4
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "glauben (الفعل)",
+          "dominant_count": 183,
+          "dominant_pct": 83.18,
+          "equivalents": {
+            "glauben (الفعل)": 183,
+            "Gläubige / gläubig": 36
+          },
+          "unclassified_count": 1,
+          "unclassified_pct": 0.45,
+          "unclassified_ayahs": [
+            "29:52"
+          ]
+        },
+        "زيدان": {
+          "dominant_equivalent": "Iman / Mumin",
+          "dominant_count": 220,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Iman / Mumin": 220
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "glauben (الفعل)",
+          "dominant_count": 214,
+          "dominant_pct": 97.27,
+          "equivalents": {
+            "glauben (الفعل)": 214,
+            "Gläubige / gläubig": 6
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "المشركين": {
+      "arabic_ayah_count": 43,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Götzendiener",
+          "dominant_count": 39,
+          "dominant_pct": 90.7,
+          "equivalents": {
+            "Götzendiener": 39,
+            "beigesellen / zur Seite stellen / Teilhaber": 4
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "Götzendiener",
+          "dominant_count": 40,
+          "dominant_pct": 93.02,
+          "equivalents": {
+            "Götzendiener": 40,
+            "beigesellen / zur Seite stellen / Teilhaber": 3
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Götzendiener",
+          "dominant_count": 33,
+          "dominant_pct": 76.74,
+          "equivalents": {
+            "Götzendiener": 33,
+            "beigesellen / zur Seite stellen / Teilhaber": 6,
+            "Götzenanbeter": 4
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "زيدان": {
+          "dominant_equivalent": "Muschrik / Schirk",
+          "dominant_count": 41,
+          "dominant_pct": 95.35,
+          "equivalents": {
+            "Muschrik / Schirk": 41
+          },
+          "unclassified_count": 2,
+          "unclassified_pct": 4.65,
+          "unclassified_ayahs": [
+            "9:113",
+            "33:73"
+          ]
+        },
+        "خوري": {
+          "dominant_equivalent": "Polytheist",
+          "dominant_count": 39,
+          "dominant_pct": 90.7,
+          "equivalents": {
+            "Polytheist": 39,
+            "beigesellen / zur Seite stellen / Teilhaber": 4
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الجن": {
+      "arabic_ayah_count": 22,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Ginn",
+          "dominant_count": 22,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Ginn": 22
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "Jinn",
+          "dominant_count": 22,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Jinn": 22
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Ginn",
+          "dominant_count": 22,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Ginn": 22
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "زيدان": {
+          "dominant_equivalent": "Dschinn",
+          "dominant_count": 22,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Dschinn": 22
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "Djinn",
+          "dominant_count": 22,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Djinn": 22
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    },
+    "الفاسقين": {
+      "arabic_ayah_count": 37,
+      "translations": {
+        "بوبنهايم": {
+          "dominant_equivalent": "Frevler / frevlerisch / frevelhaft",
+          "dominant_count": 37,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Frevler / frevlerisch / frevelhaft": 37
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "رواد": {
+          "dominant_equivalent": "Frevler / frevlerisch / frevelhaft",
+          "dominant_count": 37,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Frevler / frevlerisch / frevelhaft": 37
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "ابن رسول": {
+          "dominant_equivalent": "Frevler / frevlerisch / frevelhaft",
+          "dominant_count": 31,
+          "dominant_pct": 83.78,
+          "equivalents": {
+            "Frevler / frevlerisch / frevelhaft": 31,
+            "Aufrührer / aufrührerisch": 2,
+            "Ungehorsame / ungehorsam": 2,
+            "Ruchlose / ruchlos": 1,
+            "Übertreter": 1
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "زيدان": {
+          "dominant_equivalent": "Fasiq / Fisq",
+          "dominant_count": 37,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Fasiq / Fisq": 37
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        },
+        "خوري": {
+          "dominant_equivalent": "Frevler / frevlerisch / frevelhaft",
+          "dominant_count": 37,
+          "dominant_pct": 100.0,
+          "equivalents": {
+            "Frevler / frevlerisch / frevelhaft": 37
+          },
+          "unclassified_count": 0,
+          "unclassified_pct": 0.0,
+          "unclassified_ayahs": []
+        }
+      }
+    }
+  }
+}
